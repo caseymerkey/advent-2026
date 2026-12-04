@@ -6,6 +6,11 @@ import (
 	"os"
 )
 
+type Coord struct {
+	Row int
+	Col int
+}
+
 func ReadInput(inputFile string) []string {
 	file, err := os.Open(inputFile)
 	if err != nil {
